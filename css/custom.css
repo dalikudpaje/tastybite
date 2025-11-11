@@ -1,0 +1,141 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global body styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f3;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar Styling */
+.navbar {
+  background-color: #ff6347; /* Tomato color */
+  padding: 15px 30px;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.navbar-brand:hover {
+  color: #ffe6dc !important;
+}
+
+/* Hero Section */
+#hero {
+  background: url('../assets/hero.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  flex-direction: column;
+}
+
+#hero h1 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+#hero p {
+  margin-top: 15px;
+  font-size: 1.2rem;
+}
+
+/* Button Styling */
+.btn-primary {
+  background-color: #ff6347;
+  border: none;
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #ff8567;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  margin-top: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #hero h1 {
+    font-size: 2rem;
+  }
+  #hero p {
+    font-size: 1rem;
+  }
+}
+/* 🌞 Light mode (default) */
+body {
+  background-color: #fff8f3;
+  color: #222;
+}
+
+/* 🌙 Dark mode styles */
+.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Navbar in dark mode */
+.dark-mode .navbar {
+  background-color: #222 !important;
+}
+
+/* Buttons in dark mode */
+.dark-mode .btn-primary {
+  background-color: #ff8567;
+  color: white;
+}
+
+/* Hero section in dark mode */
+.dark-mode #hero {
+  background: linear-gradient(to bottom, #222, #333);
+  color: #fff;
+}
+
+/* Footer in dark mode */
+.dark-mode footer {
+  background-color: #111;
+  color: #ccc;
+}
+
+/* Links and hover states in dark mode */
+.dark-mode a {
+  color: #ff6347;
+}
+.dark-mode a:hover {
+  color: #ff8567;
+}
+#darkModeToggle {
+  transition: background 0.3s ease, color 0.3s ease;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.dark-mode #darkModeToggle {
+  background-color: #ff8567;
+  color: white;
+}
